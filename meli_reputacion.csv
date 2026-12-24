@@ -1,6 +1,6 @@
 marca,nivel,mercadolider,nivel_real,proteccion_hasta,ventas_periodo,periodo,historico_total,historico_canceladas,calif_positivas,calif_negativas,reclamos_tasa,reclamos_cant,reclamos_real_tasa,reclamos_real_cant,cancelaciones_tasa,cancelaciones_cant,cancelaciones_real_tasa,cancelaciones_real_cant,demoras_tasa,demoras_cant,demoras_real_tasa,demoras_real_cant,actualizado
-Reebok,1_red,,,,14557,60 days,25042,3283,0,1.0,0.0054,90,,,0.017,283,,,0.4526,4661,,,2026-12-24T01:58:57-03:00
-Crocs,1_red,,,,6196,60 days,8890,1269,0,1.0,0.0094,68,,,0.0139,100,,,0.4264,2332,,,2026-12-24T01:58:57-03:00
-Kappa,1_red,,,,5726,60 days,10718,1259,0,0.46,0.005,33,,,0.0074,48,,,0.5131,1993,,,2026-12-24T01:58:57-03:00
-Columbia,3_yellow,,,,2384,60 days,4112,531,0,1.0,0.008,22,,,0.0164,45,,,0.0565,72,,,2026-12-24T01:58:57-03:00
-Piccadilly,3_yellow,,,,951,60 days,1060,108,0,0.0,0.0066,7,,,0.0094,10,,,0.1186,49,,,2026-12-24T01:58:57-03:00
+Reebok,1_red,,,,14549,60 days,25042,3291,0,1.0,0.0054,90,,,0.017,283,,,0.4526,4661,,,2026-12-24T16:29:02-03:00
+Crocs,3_yellow,,,,6258,60 days,8961,1278,0,1.0,0.0093,68,,,0.0138,100,,,0.0003,1,,,2026-12-24T16:29:02-03:00
+Kappa,5_green,,,,5744,60 days,10741,1264,0,0.46,0.0052,34,,,0.0073,48,,,0.0646,132,,,2026-12-24T16:29:02-03:00
+Columbia,3_yellow,,,,2387,60 days,4118,534,0,1.0,0.008,22,,,0.0163,45,,,0.0562,72,,,2026-12-24T16:29:02-03:00
+Piccadilly,5_green,,,,958,60 days,1069,110,0,0.0,0.0065,7,,,0.0093,10,,,0.0,0,,,2026-12-24T16:29:02-03:00
